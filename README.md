@@ -1,2 +1,1 @@
-# GenAISolutioning
-Nil
+# aws-bedrock
